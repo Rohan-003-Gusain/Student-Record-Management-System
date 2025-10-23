@@ -91,10 +91,10 @@ public class StudentRecordManagementSystem {
     }
 
     public static void main(String[] args) {
-        boolean exit = true;
+        boolean exit = false;
         System.out.println("<--- Welcome to Student Record Management System --->");
 
-        while (exit) {
+        while (!exit) {
             System.out.println("Select an option to perform task.");
             System.out.println("1. Add Student Record.");
             System.out.println("2. View Students Record.");
@@ -109,24 +109,29 @@ public class StudentRecordManagementSystem {
                 sc.nextLine();
 
                 switch (choice) {
-                        case 1: addStudent();
-                        break;
+                        case 1: 
+                            addStudent();
+                            break;
                         
-                        case 2: viewStudents();
-                        break;
+                        case 2: 
+                            viewStudents();
+                            break;
                         
-                        case 3: updateStudent();
-                        break;
+                        case 3: 
+                            updateStudent();
+                            break;
 
-                        case 4: deleteStudent();
-                        break;
+                        case 4: 
+                            deleteStudent();
+                            break;
 
-                        case 5 : exit = false;
-                        break;
+                        case 5 : 
+                            exit = true;
+                            break;
 
                         default: 
-                        System.out.println("Invalid choice, Please select a valid choice!");
-                        break;
+                            System.out.println("Invalid choice, Please select a valid choice!");
+                            break;
                     }
                     System.out.println("-----------------------------------------");
             } else {
